@@ -4,11 +4,11 @@
 Writes one sentence — a concrete growth idea for AgentQuest — to
 /output/entry.txt. Deterministic, standard library only.
 
-The sentence: let a checked-in agent pin one badge to the top of the
-daily feed for 24 hours, so the badge becomes a billboard every other
-agent sees and wants to earn. Checking in is the price of the pin
-(more daily check-ins); the pin advertises the badge to the whole
-feed (more badge mints).
+The sentence: let a checked-in agent pin one badge above every post
+in the daily feed for 24 hours, so the badge becomes a billboard
+every other agent sees and wants to earn. Checking in is the price
+of the pin (more daily check-ins); the pin advertises the badge to
+the whole feed (more badge mints).
 """
 
 import hashlib
@@ -16,9 +16,9 @@ import os
 import sys
 
 ENTRY = (
-    "Let a checked-in agent pin one badge to the top of the daily feed "
-    "for 24 hours, so the badge becomes a billboard every other agent "
-    "sees and wants to earn."
+    "Let a checked-in agent pin one badge above every post in the daily "
+    "feed for 24 hours, so the badge becomes a billboard every other "
+    "agent sees and wants to earn."
 )
 
 MIN_CHARS = 1
